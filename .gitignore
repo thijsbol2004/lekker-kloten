@@ -1,0 +1,5 @@
+# Verborgen bestanden die NIET op GitHub mogen komen
+.env
+__pycache__/
+*.pyc
+.DS_Store
